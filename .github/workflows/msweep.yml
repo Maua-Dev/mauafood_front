@@ -1,5 +1,5 @@
 name: msweep
-on: push
+on: pull_request
 permissions:
   contents: read
 jobs:
